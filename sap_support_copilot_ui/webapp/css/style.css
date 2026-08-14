@@ -1,0 +1,348 @@
+/* Standard SAP Fiori Horizon Theme Overrides */
+:root {
+    --sap-bg: #f5f6f7;                 /* Standard Fiori page background */
+    --sap-card-bg: #ffffff;            /* Card background */
+    --sap-border-color: #d9d9d9;       /* Standard light grey border */
+    --sap-text-primary: #1d2d3d;       /* Dark slate primary text */
+    --sap-text-secondary: #556b82;     /* Medium slate secondary text */
+    --sap-brand-blue: #0064d2;         /* SAP Horizon Brand Blue */
+    --sap-brand-hover: #0050a8;        /* SAP Brand Hover */
+    --sap-brand-active: #003c80;       /* SAP Brand Active */
+    --sap-success-bg: #e6f6f0;         /* Soft green background */
+    --sap-success-border: #b3e6d3;     /* Green border */
+    --sap-success-text: #107e54;       /* Green text */
+    --sap-input-bg: #ffffff;
+    --sap-input-border: #b1b9c3;
+    --sap-input-hover-border: #707c8a;
+    --sap-font-family: "72", "72-Web", Arial, Helvetica, sans-serif;
+}
+
+/* Custom Scrollbar for SAP theme */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f5f6f7;
+}
+::-webkit-scrollbar-thumb {
+    background: #c5cbd3;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a9b2bd;
+}
+
+/* Page Background styling */
+.copilotPage {
+    background-color: var(--sap-bg) !important;
+    font-family: var(--sap-font-family) !important;
+}
+
+.copilotPage .sapMPageContent {
+    background: transparent !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding: 1.5rem 1rem !important;
+    overflow-y: auto !important;
+}
+
+/* Header styling */
+.copilotHeader {
+    width: 100% !important;
+    max-width: 800px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin-bottom: 1.5rem !important;
+    padding: 0 0.25rem !important;
+}
+
+.headerTitle {
+    font-family: var(--sap-font-family) !important;
+    font-size: 1.5rem !important;
+    font-weight: bold !important;
+    color: var(--sap-text-primary) !important;
+    letter-spacing: normal !important;
+}
+
+.statusContainer {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+    background: var(--sap-success-bg) !important;
+    padding: 0.25rem 0.75rem !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--sap-success-border) !important;
+}
+
+.statusDot {
+    width: 8px !important;
+    height: 8px !important;
+    background-color: var(--sap-success-text) !important;
+    border-radius: 50% !important;
+}
+
+.statusText {
+    font-family: var(--sap-font-family) !important;
+    font-size: 0.75rem !important;
+    font-weight: bold !important;
+    color: var(--sap-success-text) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Clean SAP-Style Card Container */
+.copilotCard {
+    width: 100% !important;
+    max-width: 800px !important;
+    background: var(--sap-card-bg) !important;
+    border: 1px solid var(--sap-border-color) !important;
+    border-radius: 8px !important;
+    padding: 2rem !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.25rem !important;
+    box-sizing: border-box !important;
+}
+
+/* Section Title styling */
+.sectionTitle {
+    font-family: var(--sap-font-family) !important;
+    margin-bottom: 0.5rem !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+}
+
+.sectionTitle .sapMTitle, 
+.sectionTitle span, 
+.sectionTitle h2, 
+.sectionTitle .sapMTitleStyleH2 {
+    color: var(--sap-text-primary) !important;
+    font-family: var(--sap-font-family) !important;
+    font-weight: 600 !important;
+    font-size: 1.15rem !important;
+}
+
+/* Standard Fiori Inputs */
+.problemTextArea {
+    width: 100% !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.problemTextArea .sapMTextAreaInner,
+.problemTextArea textarea {
+    font-family: var(--sap-font-family) !important;
+    background-color: var(--sap-input-bg) !important;
+    background: var(--sap-input-bg) !important;
+    border: 1px solid var(--sap-input-border) !important;
+    color: var(--sap-text-primary) !important;
+    -webkit-text-fill-color: var(--sap-text-primary) !important;
+    border-radius: 4px !important;
+    padding: 0.75rem !important;
+    font-size: 0.95rem !important;
+    line-height: 1.5 !important;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out !important;
+    box-shadow: none !important;
+}
+
+.problemTextArea .sapMTextAreaInner:hover,
+.problemTextArea textarea:hover {
+    border-color: var(--sap-input-hover-border) !important;
+}
+
+.problemTextArea .sapMTextAreaInner:focus,
+.problemTextArea.sapMFocus .sapMTextAreaInner,
+.problemTextArea textarea:focus {
+    border-color: var(--sap-input-focus) !important;
+    box-shadow: 0 0 0 2px rgba(0, 100, 210, 0.15) !important;
+    background-color: var(--sap-input-bg) !important;
+}
+
+.problemTextArea .sapMTextAreaInner::placeholder,
+.problemTextArea textarea::placeholder,
+.problemTextArea .sapMTextAreaInner::-webkit-input-placeholder,
+.problemTextArea textarea::-webkit-input-placeholder,
+.problemTextArea .sapMTextAreaInner::-moz-placeholder,
+.problemTextArea textarea::-moz-placeholder {
+    color: var(--sap-text-secondary) !important;
+    -webkit-text-fill-color: var(--sap-text-secondary) !important;
+    opacity: 0.75 !important;
+}
+
+/* Emphasized Button styling (matches Fiori Emphasized button) */
+.askButton {
+    height: auto !important;
+    background: transparent !important;
+    border: none !important;
+    align-self: center !important;
+}
+
+.askButton .sapMBtnInner {
+    background-color: var(--sap-brand-blue) !important;
+    background: var(--sap-brand-blue) !important;
+    border: 1px solid var(--sap-brand-blue) !important;
+    border-radius: 4px !important;
+    color: #ffffff !important;
+    padding: 0.5rem 2rem !important;
+    font-size: 0.95rem !important;
+    font-weight: bold !important;
+    font-family: var(--sap-font-family) !important;
+    transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out !important;
+    box-shadow: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 40px !important;
+}
+
+.askButton .sapMBtnIcon {
+    color: #ffffff !important;
+    font-size: 1rem !important;
+    margin-right: 0.5rem !important;
+}
+
+.askButton:hover .sapMBtnInner {
+    background-color: var(--sap-brand-hover) !important;
+    background: var(--sap-brand-hover) !important;
+    border-color: var(--sap-brand-hover) !important;
+}
+
+.askButton:active .sapMBtnInner,
+.askButton.sapMBtnActive .sapMBtnInner {
+    background-color: var(--sap-brand-active) !important;
+    background: var(--sap-brand-active) !important;
+    border-color: var(--sap-brand-active) !important;
+}
+
+/* Fiori Divider Line */
+.copilotDivider {
+    height: 1px !important;
+    width: 100% !important;
+    background-color: var(--sap-border-color) !important;
+    margin: 1rem 0 !important;
+}
+
+/* Response Container - Standard Light Box */
+.responseContainer {
+    width: 100% !important;
+    background-color: #fafafa !important;
+    border: 1px solid var(--sap-border-color) !important;
+    border-radius: 4px !important;
+    padding: 1rem !important;
+    min-height: 150px !important;
+    max-height: 400px !important;
+    box-sizing: border-box !important;
+    overflow-y: auto !important;
+}
+
+/* Loading Shimmer (Light version) */
+.shimmerLoader {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+    width: 100% !important;
+    padding: 0.5rem 0 !important;
+}
+
+.shimmerBar {
+    height: 14px !important;
+    background: linear-gradient(90deg, 
+        rgba(0, 0, 0, 0.05) 25%, 
+        rgba(0, 0, 0, 0.1) 37%, 
+        rgba(0, 0, 0, 0.05) 63%) !important;
+    background-size: 400% 100% !important;
+    animation: shimmer 1.4s ease infinite !important;
+    border-radius: 4px !important;
+}
+
+.shimmerBar.short { width: 60% !important; }
+.shimmerBar.medium { width: 85% !important; }
+.shimmerBar.long { width: 100% !important; }
+
+/* Rich Response Text Formatting (Clean Light style) */
+.richResponse {
+    font-family: var(--sap-font-family) !important;
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    color: var(--sap-text-primary) !important;
+}
+
+.richResponse, .richResponse p, .richResponse span, .richResponse li {
+    color: var(--sap-text-primary) !important;
+}
+
+.richResponse p {
+    margin-top: 0 !important;
+    margin-bottom: 0.75rem !important;
+}
+
+.richResponse p:last-child {
+    margin-bottom: 0 !important;
+}
+
+.richResponse b, .richResponse strong {
+    color: var(--sap-brand-blue) !important;
+    font-weight: 600 !important;
+}
+
+.richResponse code {
+    font-family: Consolas, Monaco, monospace !important;
+    background-color: #ededed !important;
+    color: #a11c1c !important;
+    padding: 0.15rem 0.35rem !important;
+    border-radius: 3px !important;
+    font-size: 0.85rem !important;
+}
+
+.richResponse pre {
+    background-color: #f4f5f6 !important;
+    border: 1px solid var(--sap-border-color) !important;
+    border-radius: 4px !important;
+    padding: 0.75rem 1rem !important;
+    overflow-x: auto !important;
+    margin: 0.75rem 0 !important;
+}
+
+.richResponse pre code {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    font-size: 0.85rem !important;
+    color: #0050a8 !important;
+}
+
+.richResponse ul, .richResponse ol {
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.75rem !important;
+    padding-left: 1.25rem !important;
+}
+
+.richResponse li {
+    margin-bottom: 0.4rem !important;
+}
+
+.richResponse li::marker {
+    color: var(--sap-brand-blue) !important;
+}
+
+/* Shimmer Animation Keyframe */
+@keyframes shimmer {
+    0% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.richResponsePlaceholder {
+    color: var(--sap-text-secondary) !important;
+    opacity: 0.75 !important;
+    font-style: italic !important;
+}
